@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: product-service
+
+  config:
+    import: configserver:http://localhost:8888
+  cloud:
+    fail-fast: true
+logging:
+  level:
+    org.springframework.cloud.config: DEBUG
